@@ -1,0 +1,16 @@
+.{
+    .name = .FN_Simulation,
+    .fingerprint = 0x47056825a2bd4483,
+    .version = "0.0.0",
+    .dependencies = .{
+        .sdl_wrap = .{
+            .path = "Third_Party/SDL",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "Third_Party",
+    },
+}
